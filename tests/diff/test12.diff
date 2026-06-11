@@ -1,0 +1,18 @@
+--- temp.out.norm	2026-05-17 00:11:22.010401500 +0300
++++ tests/out/test12.out.norm	2026-05-17 00:11:22.018406500 +0300
+@@ -1,9 +1,15 @@
+ OK
++OK
++OK
++OK
++OK
++OK
+ colony 3 BoydStevens EthanMatthews TabithaMatthews
+ mystery 2 BoydStevens EthanMatthews
+ newcomer 2 EthanMatthews TabithaMatthews
+ sheriff 1 BoydStevens
+ survivor 1 BoydStevens
++OK
+ colony 3 BoydStevens EthanMatthews TabithaMatthews
+ mystery 2 BoydStevens EthanMatthews
+ newcomer 3 EthanMatthews JimMatthews TabithaMatthews

@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 03:03:32.007578400 +0300
++++ tests/out/test58.out.norm	2026-05-17 03:03:32.014995600 +0300
+@@ -140,7 +140,7 @@
+ busuioc 1 r2
+ cartof 1 r2
+ ceapa 1 r2
+-cimbru 2 r2 ː^]
++cimbru 1 r2
+ ciuperci 1 r2
+ drojdie 1 r2
+ fasole 1 r2
+@@ -154,7 +154,7 @@
+ orez 1 r2
+ ou 1 r2
+ patrunjel 1 r2
+-piper 2 r2 ː^]
++piper 1 r2
+ rosii 1 r2
+ sare 1 r2
+ telina 1 r2

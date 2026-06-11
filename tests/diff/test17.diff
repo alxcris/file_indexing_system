@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:22.457342100 +0300
++++ tests/out/test17.out.norm	2026-05-17 00:11:22.466340800 +0300
+@@ -1,5 +1,10 @@
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
+ chosen 1 AnakinSkywalker
+ force 1 AnakinSkywalker
+ jedi 2 AnakinSkywalker ObiWanKenobi
+@@ -7,6 +12,7 @@
+ republic 1 PadmeAmidala
+ senator 1 PadmeAmidala
+ sith 1 AnakinSkywalker
++OK
+ chosen 1 AnakinSkywalker
+ force 1 AnakinSkywalker
+ jedi 3 AnakinSkywalker MaceWindu ObiWanKenobi

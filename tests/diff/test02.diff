@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 00:11:21.325069800 +0300
++++ tests/out/test02.out.norm	2026-05-17 00:11:21.331584700 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ force 3 DarthVader LukeSkywalker YodaMaster
+ jedi 2 LukeSkywalker YodaMaster
+ leader 1 PrincessLeia
+@@ -6,6 +11,8 @@
+ sith 1 DarthVader
+ smuggler 1 HanSolo
+ wisdom 1 YodaMaster
++OK
++OK
+ droid 1 R2D2
+ emperor 1 EmperorPalpatine
+ force 3 DarthVader LukeSkywalker YodaMaster

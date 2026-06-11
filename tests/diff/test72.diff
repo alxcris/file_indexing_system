@@ -1,0 +1,17 @@
+--- temp.out.norm	2026-05-17 02:27:47.122849200 +0300
++++ tests/out/test72.out.norm	2026-05-17 02:27:47.138363000 +0300
+@@ -2,8 +2,12 @@
+ OK
+ OK
+ OK
+-OKOKOKOK
+-OKcompozitor 2 elisabeth enescu
++EMPTY
++1 eugen
++1 enescu
++OK
++2 elisabeth enescu
++compozitor 2 elisabeth enescu
+ dramaturg 1 eugen
+ literatura 1 eminescu
+ pian 1 elisabeth

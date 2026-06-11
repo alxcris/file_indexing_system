@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:05:02.075731300 +0300
++++ tests/out/test41.out.norm	2026-05-17 02:05:02.090250700 +0300
+@@ -0,0 +1,11 @@
++OK
++EXISTS
++OK
++a 1 doc1
++mar 1 doc2
++OK
++OK
++a 1 doc1
++mar 1 doc2
++munte 1 doc3
++x 1 doc4

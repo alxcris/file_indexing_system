@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 00:11:22.785383400 +0300
++++ tests/out/test20.out.norm	2026-05-17 00:11:22.792380300 +0300
+@@ -1,11 +1,17 @@
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
+ fireflies 1 Abby
+ jackson 2 Dina JesseWilliams
+ revenge 1 Abby
+ soldier 1 Abby
+ survivor 2 Dina JesseWilliams
+ wlf 1 Abby
++OK
+ ally 1 Lev
+ fireflies 1 Abby
+ jackson 2 Dina JesseWilliams

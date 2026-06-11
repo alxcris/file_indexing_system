@@ -1,0 +1,11 @@
+--- temp.out.norm	2026-05-17 00:24:26.203947400 +0300
++++ tests/out/test23.out.norm	2026-05-17 00:24:26.214947100 +0300
+@@ -14,6 +14,6 @@
+ smuggler 1 SullyMcaffrey
+ thief 1 SamDrake
+ treasure 2 NathanDrake SullyMcaffrey
+-5 ChloeFrager  ElenaFisher  NathanDrake  SamDrake  SullyMcaffrey
+-2 NathanDrake  SullyMcaffrey
++5 ChloeFrager ElenaFisher NathanDrake SamDrake SullyMcaffrey
++2 NathanDrake SullyMcaffrey
+ OK

@@ -1,0 +1,38 @@
+--- temp.out.norm	2026-05-17 03:03:33.688956100 +0300
++++ tests/out/test80.out.norm	2026-05-17 03:03:33.698472000 +0300
+@@ -61,7 +61,7 @@
+ nor 2 d0 d4
+ ocean 2 d0 d2
+ oglinda 3 d0 d2 d4
+-orizont 5 d0 d2 d4 d4 d5
++orizont 4 d0 d2 d4 d5
+ padure 4 d0 d2 d4 d5
+ pasare 3 d0 d4 d5
+ penita 1 d5
+@@ -145,7 +145,7 @@
+ nor 2 d0 d4
+ ocean 3 d0 d2 d7
+ oglinda 3 d0 d2 d4
+-orizont 6 d0 d2 d4 d4 d5 d6
++orizont 5 d0 d2 d4 d5 d6
+ padure 5 d0 d2 d4 d5 d7
+ pasare 4 d0 d4 d5 d7
+ penita 2 d5 d7
+@@ -251,7 +251,7 @@
+ nor 2 d0 d8
+ ocean 5 d0 d2 d7 d8 d9
+ oglinda 3 d0 d2 d8
+-orizont 5 d0 d2 d5 d8 d9
++orizont 4 d0 d2 d5 d8
+ padure 5 d0 d2 d5 d7 d9
+ pasare 4 d0 d5 d7 d9
+ penita 3 d5 d7 d8
+@@ -278,7 +278,7 @@
+ telescop 3 d0 d2 d8
+ timp 3 d0 d7 d8
+ umbra 2 d0 d5
+-univers 2 d0 d9
++univers 1 d0
+ vant 1 d8
+ vis 3 d0 d2 d8
+ viteza 3 d0 d5 d8

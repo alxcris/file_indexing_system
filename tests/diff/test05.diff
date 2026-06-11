@@ -1,0 +1,19 @@
+--- temp.out.norm	2026-05-17 00:11:21.525616400 +0300
++++ tests/out/test05.out.norm	2026-05-17 00:11:21.532050700 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ boston 1 Joel
+ fireflies 3 Joel Marlene Riley
+ immune 2 Ellie Riley
+@@ -5,6 +10,7 @@
+ leader 1 Marlene
+ smuggler 1 Tess
+ survivor 3 Ellie Joel Tess
++OK
+ boston 1 Joel
+ fireflies 3 Joel Marlene Riley
+ immune 2 Ellie Riley

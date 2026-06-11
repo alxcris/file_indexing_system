@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.331614100 +0300
++++ tests/out/test36.out.norm	2026-05-17 02:27:44.337645700 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 2 Atreus Kratos
+ 2 Kratos Atreus
+-OKOKOKarrows 1 Atreus
++3 Atreus Freya Kratos
++3 Atreus Kratos Mimir
++1 Freya
++arrows 1 Atreus
+ giant 3 Atreus Kratos Mimir
+ god 2 Atreus Kratos
+ goddess 1 Freya

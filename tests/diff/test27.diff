@@ -1,0 +1,16 @@
+--- temp.out.norm	2026-05-17 00:24:26.553504800 +0300
++++ tests/out/test27.out.norm	2026-05-17 00:24:26.560500000 +0300
+@@ -6,11 +6,11 @@
+ OK
+ OK
+ OK
+-3 BoydStevens  EthanMatthews  Victor
++3 BoydStevens EthanMatthews Victor
+ 3 BoydStevens Victor EthanMatthews
+ 2 BoydStevens Victor
+ OK
+-4 BoydStevens  EthanMatthews  SaraMyers  Victor
++4 BoydStevens EthanMatthews SaraMyers Victor
+ colony 3 BoydStevens EthanMatthews Victor
+ mystery 4 BoydStevens EthanMatthews SaraMyers Victor
+ newcomer 2 EthanMatthews JimMatthews

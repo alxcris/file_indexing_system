@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.198511100 +0300
++++ tests/out/test34.out.norm	2026-05-17 02:27:44.206491200 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 4 AltairIbnLaAhad ConnorKenway EdwardKenway EzioAuditore
+ 2 EzioAuditore AltairIbnLaAhad
+-OKOKOKassassin 4 AltairIbnLaAhad ConnorKenway EdwardKenway EzioAuditore
++4 AltairIbnLaAhad ConnorKenway EdwardKenway EzioAuditore
++3 AltairIbnLaAhad ConnorKenway EzioAuditore
++1 ConnorKenway
++assassin 4 AltairIbnLaAhad ConnorKenway EdwardKenway EzioAuditore
+ brotherhood 3 AltairIbnLaAhad ConnorKenway EzioAuditore
+ crusades 1 AltairIbnLaAhad
+ mohawk 1 ConnorKenway

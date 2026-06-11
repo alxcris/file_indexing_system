@@ -1,0 +1,46 @@
+--- temp.out.norm	2026-05-17 00:11:25.032757200 +0300
++++ tests/out/test45.out.norm	2026-05-17 00:11:25.053947000 +0300
+@@ -1,3 +1,12 @@
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
+ adancime 4 doc1 doc2 doc4 doc8
+ adrenalina 3 doc3 doc4 doc7
+ aer 3 doc0 doc3 doc5
+@@ -146,6 +155,15 @@
+ vis 3 doc0 doc6 doc7
+ zapada 3 doc3 doc4 doc6
+ zgomot 2 doc4 doc7
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
+ adancime 8 doc1 doc13 doc14 doc15 doc17 doc2 doc4 doc8
+ adrenalina 5 doc11 doc14 doc3 doc4 doc7
+ aer 4 doc0 doc13 doc3 doc5
+@@ -296,6 +314,14 @@
+ vis 7 doc0 doc10 doc14 doc16 doc6 doc7 doc9
+ zapada 8 doc11 doc12 doc13 doc14 doc16 doc3 doc4 doc6
+ zgomot 3 doc12 doc4 doc7
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
+ adancime 11 doc1 doc13 doc14 doc15 doc17 doc18 doc19 doc2 doc22 doc4 doc8
+ adrenalina 10 doc11 doc14 doc19 doc20 doc22 doc23 doc24 doc3 doc4 doc7
+ aer 9 doc0 doc13 doc18 doc20 doc21 doc24 doc25 doc3 doc5

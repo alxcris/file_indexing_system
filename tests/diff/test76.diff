@@ -1,0 +1,24 @@
+--- temp.out.norm	2026-05-17 02:27:47.470578700 +0300
++++ tests/out/test76.out.norm	2026-05-17 02:27:47.476577100 +0300
+@@ -1,13 +1,18 @@
+ OK
+ EMPTY
+-OKOKOK
++EMPTY
++1 a0
++OK
+ 1 a0
+ OK
+-OKOK
++EMPTY
++OK
+ OK
+ NOT FOUND
+ OK
+-OKOKabis 1 a1
++1 a1
++1 a1
++abis 1 a1
+ ecou 1 a1
+ efemer 1 a1
+ elixir 1 a1

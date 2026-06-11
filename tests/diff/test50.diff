@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 03:17:33.086202800 +0300
++++ tests/out/test50.out.norm	2026-05-17 03:17:33.103297500 +0300
+@@ -26,7 +26,6 @@
+ OK
+ OK
+ NOT FOUND
+-NOT FOUND
+ OK
+ adancime 10 doc1 doc11 doc13 doc21 doc22 doc25 doc4 doc7 doc8 doc9
+ adrenalina 9 doc10 doc16 doc18 doc20 doc21 doc3 doc4 doc6 doc8

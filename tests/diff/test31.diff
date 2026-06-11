@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.012127600 +0300
++++ tests/out/test31.out.norm	2026-05-17 02:27:44.018133400 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 4 CaptainAmerica IronMan Thor WandaMaximoff
+ 3 IronMan WandaMaximoff CaptainAmerica
+-OKOKOKasgardian 1 Thor
++4 CaptainAmerica IronMan Thor WandaMaximoff
++1 Thor
++1 IronMan
++asgardian 1 Thor
+ avenger 4 CaptainAmerica IronMan Thor WandaMaximoff
+ billionaire 1 IronMan
+ chaos 1 WandaMaximoff

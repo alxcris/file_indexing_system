@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 00:11:25.700757400 +0300
++++ tests/out/test53.out.norm	2026-05-17 00:11:25.708755700 +0300
+@@ -99,6 +99,7 @@
+ OK
+ OK
+ OK
++OK
+ acas 1 f_gigant
+ albastru 1 f_gigant
+ amintire 1 f_gigant

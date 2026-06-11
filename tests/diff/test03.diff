@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 00:11:21.387565800 +0300
++++ tests/out/test03.out.norm	2026-05-17 00:11:21.394561800 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ bard 1 Jaskier
+ chaos 1 Yennefer
+ elderblood 1 Ciri
+@@ -8,6 +13,8 @@
+ sorceress 2 Triss Yennefer
+ swords 1 Geralt
+ witcher 2 Ciri Geralt
++OK
++OK
+ bard 1 Jaskier
+ chaos 1 Yennefer
+ elderblood 1 Ciri

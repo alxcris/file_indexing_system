@@ -1,0 +1,7 @@
+--- temp.out.norm	2026-05-17 03:08:04.037251500 +0300
++++ tests/out/test54.out.norm	2026-05-17 03:08:04.056070400 +0300
+@@ -1673,3 +1673,4 @@
+ zgomot 1 rand
+ OK
+ NOT FOUND
++EMPTY

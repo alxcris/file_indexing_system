@@ -1,0 +1,28 @@
+--- temp.out.norm	2026-05-17 03:17:32.985101400 +0300
++++ tests/out/test49.out.norm	2026-05-17 03:17:32.994102400 +0300
+@@ -174,7 +174,6 @@
+ vacanta 1 f15
+ vara 1 f15
+ NOT FOUND
+-NOT FOUND
+ OK
+ OK
+ OK
+@@ -182,7 +181,6 @@
+ OK
+ OK
+ NOT FOUND
+-NOT FOUND
+ absente 1 f5
+ aplauze 1 f20
+ autobuz 1 f18
+@@ -268,9 +266,6 @@
+ NOT FOUND
+ NOT FOUND
+ NOT FOUND
+-NOT FOUND
+-NOT FOUND
+-NOT FOUND
+ absente 2 f1 f5
+ aplauze 1 f20
+ autobuz 1 f18

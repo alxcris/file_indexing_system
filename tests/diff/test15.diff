@@ -1,0 +1,19 @@
+--- temp.out.norm	2026-05-17 00:11:22.297326800 +0300
++++ tests/out/test15.out.norm	2026-05-17 00:11:22.307498600 +0300
+@@ -1,10 +1,16 @@
+ OK
++OK
++OK
++OK
++OK
++OK
+ blood 1 PowerBlood
+ chainsaw 1 Denji
+ devil 3 Denji HayakawaAki PowerBlood
+ fiend 2 Denji PowerBlood
+ hunter 2 Denji HayakawaAki
+ sword 1 HayakawaAki
++OK
+ blood 1 PowerBlood
+ chainsaw 1 Denji
+ control 1 MakimaSan

@@ -1,0 +1,16 @@
+--- temp.out.norm	2026-05-17 00:24:26.660903700 +0300
++++ tests/out/test28.out.norm	2026-05-17 00:24:26.669932100 +0300
+@@ -6,11 +6,11 @@
+ OK
+ OK
+ OK
+-3 ArminArlert  LeviAckerman  MikasaAckerman
++3 ArminArlert LeviAckerman MikasaAckerman
+ 3 LeviAckerman MikasaAckerman ArminArlert
+ 1 ErenYeager
+ OK
+-2 ErenYeager  ReinerBraun
++2 ErenYeager ReinerBraun
+ 2 LeviAckerman MikasaAckerman
+ ackerman 2 LeviAckerman MikasaAckerman
+ eldian 2 ArminArlert ErenYeager

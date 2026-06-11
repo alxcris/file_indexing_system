@@ -1,0 +1,61 @@
+--- temp.out.norm	2026-05-17 00:11:26.302642800 +0300
++++ tests/out/test60.out.norm	2026-05-17 00:11:26.338158900 +0300
+@@ -4,6 +4,20 @@
+ OK
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
++OK
+ adancime 11 doc0 doc1 doc10 doc12 doc2 doc3 doc4 doc5 doc6 doc8 doc9
+ adrenalina 11 doc0 doc1 doc10 doc11 doc12 doc2 doc3 doc4 doc6 doc7 doc9
+ aer 9 doc1 doc10 doc12 doc13 doc2 doc3 doc6 doc8 doc9
+@@ -462,6 +476,9 @@
+ OK
+ OK
+ OK
++OK
++OK
++OK
+ adancime 12 doc0 doc1 doc10 doc12 doc14 doc2 doc3 doc4 doc5 doc6 doc8 doc9
+ adrenalina 11 doc0 doc1 doc10 doc12 doc15 doc2 doc3 doc4 doc6 doc7 doc9
+ aer 11 doc1 doc10 doc12 doc13 doc14 doc15 doc2 doc3 doc6 doc8 doc9
+@@ -614,6 +631,7 @@
+ zgomot 12 doc0 doc1 doc10 doc12 doc13 doc15 doc3 doc5 doc6 doc7 doc8 doc9
+ OK
+ OK
++OK
+ adancime 13 doc0 doc1 doc10 doc12 doc14 doc16 doc2 doc3 doc4 doc5 doc6 doc8 doc9
+ adrenalina 12 doc0 doc1 doc10 doc12 doc15 doc16 doc2 doc3 doc4 doc6 doc7 doc9
+ aer 12 doc1 doc10 doc12 doc13 doc14 doc15 doc16 doc2 doc3 doc6 doc8 doc9
+@@ -768,6 +786,8 @@
+ OK
+ OK
+ OK
++OK
++OK
+ adancime 15 doc0 doc1 doc10 doc12 doc14 doc16 doc17 doc18 doc2 doc3 doc4 doc5 doc6 doc8 doc9
+ adrenalina 14 doc0 doc1 doc10 doc12 doc15 doc16 doc17 doc18 doc2 doc3 doc4 doc6 doc7 doc9
+ aer 13 doc1 doc10 doc12 doc13 doc14 doc15 doc16 doc18 doc2 doc3 doc6 doc8 doc9
+@@ -921,6 +941,10 @@
+ OK
+ OK
+ OK
++OK
++OK
++OK
++OK
+ OK
+ NOT FOUND
+ adancime 15 doc0 doc1 doc10 doc12 doc16 doc17 doc18 doc19 doc2 doc3 doc4 doc5 doc6 doc8 doc9

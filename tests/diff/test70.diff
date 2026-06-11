@@ -1,0 +1,18 @@
+--- temp.out.norm	2026-05-17 03:17:34.612987900 +0300
++++ tests/out/test70.out.norm	2026-05-17 03:17:34.649989100 +0300
+@@ -466,7 +466,6 @@
+ zapada 5 doc3 doc5 doc6 doc7 doc8
+ zgomot 7 doc2 doc3 doc4 doc5 doc6 doc7 doc8
+ NOT FOUND
+-NOT FOUND
+ 5 doc2 doc4 doc5 doc6 doc7
+ 5 doc3 doc4 doc5 doc7 doc8
+ 6 doc2 doc3 doc5 doc6 doc7 doc8
+@@ -1715,7 +1714,6 @@
+ 4 doc2 doc4 doc11 doc16
+ 2 doc2 doc17
+ NOT FOUND
+-NOT FOUND
+ 10 doc10 doc11 doc12 doc13 doc18 doc3 doc4 doc5 doc6 doc7
+ adancime 10 doc0 doc10 doc11 doc13 doc16 doc18 doc3 doc5 doc6 doc7
+ adrenalina 12 doc10 doc11 doc13 doc14 doc16 doc17 doc18 doc2 doc3 doc4 doc5 doc6

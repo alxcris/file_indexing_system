@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:21.684077600 +0300
++++ tests/out/test07.out.norm	2026-05-17 00:11:21.691077400 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ ghost 1 JinSakai
+ mongol 1 Khotun
+ samurai 1 JinSakai
+@@ -5,6 +10,9 @@
+ thief 1 Yuna
+ tsushima 1 JinSakai
+ warlord 1 Khotun
++OK
++OK
++OK
+ ghost 2 Atsu JinSakai
+ mongol 1 Khotun
+ samurai 2 JinSakai Masako

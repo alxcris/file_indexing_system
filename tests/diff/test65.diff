@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 03:17:34.227655700 +0300
++++ tests/out/test65.out.norm	2026-05-17 03:17:34.257656100 +0300
+@@ -1726,7 +1726,6 @@
+ OK
+ NOT FOUND
+ NOT FOUND
+-NOT FOUND
+ 7 doc0 doc10 doc11 doc3 doc7 doc8 doc9
+ OK
+ 8 doc0 doc10 doc11 doc3 doc5 doc7 doc8 doc9

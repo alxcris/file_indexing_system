@@ -1,0 +1,18 @@
+--- temp.out.norm	2026-05-17 00:11:21.747586400 +0300
++++ tests/out/test08.out.norm	2026-05-17 00:11:21.755587900 +0300
+@@ -1,8 +1,15 @@
++OK
++OK
++OK
++OK
++OK
+ adventurer 2 ElenaFisher NathanDrake
+ hunter 1 NathanDrake
+ journalist 1 ElenaFisher
+ smuggler 1 SullyMcaffrey
+ treasure 2 NathanDrake SullyMcaffrey
++OK
++OK
+ adventurer 4 ChloeFrager ElenaFisher NathanDrake SamDrake
+ hunter 1 NathanDrake
+ journalist 1 ElenaFisher

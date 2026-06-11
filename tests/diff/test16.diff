@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:22.377294400 +0300
++++ tests/out/test16.out.norm	2026-05-17 00:11:22.385297900 +0300
+@@ -1,5 +1,10 @@
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
+ avenger 2 DrStrange SpiderMan
+ chaos 1 WandaMaximoff
+ hero 1 SpiderMan
+@@ -7,6 +12,7 @@
+ sorcerer 1 DrStrange
+ webslinger 1 SpiderMan
+ witch 1 WandaMaximoff
++OK
+ avenger 2 DrStrange SpiderMan
+ chaos 1 WandaMaximoff
+ hero 1 SpiderMan

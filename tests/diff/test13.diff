@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:22.089511300 +0300
++++ tests/out/test13.out.norm	2026-05-17 00:11:22.097414500 +0300
+@@ -1,5 +1,10 @@
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
+ ackerman 1 MikasaAckerman
+ eldian 2 ArminArlert ErenYeager
+ founder 1 ErenYeager
+@@ -9,6 +14,7 @@
+ strategist 1 ArminArlert
+ survey 2 ArminArlert MikasaAckerman
+ titan 1 ErenYeager
++OK
+ ackerman 1 MikasaAckerman
+ eldian 2 ArminArlert ErenYeager
+ founder 1 ErenYeager

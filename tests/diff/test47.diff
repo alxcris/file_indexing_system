@@ -1,0 +1,25 @@
+--- temp.out.norm	2026-05-17 00:11:25.220480600 +0300
++++ tests/out/test47.out.norm	2026-05-17 00:11:25.230480600 +0300
+@@ -1,3 +1,6 @@
++OK
++OK
++OK
+ acas 3 f_lung_1 f_lung_2 f_lung_3
+ albastru 3 f_lung_1 f_lung_2 f_lung_3
+ amintire 3 f_lung_1 f_lung_2 f_lung_3
+@@ -98,6 +101,7 @@
+ canapea 3 f_lung_1 f_lung_2 f_lung_3
+ canar 3 f_lung_1 f_lung_2 f_lung_3
+ nou 3 f_lung_1 f_lung_2 f_lung_3
++OK
+ acas 2 f_lung_2 f_lung_3
+ albastru 2 f_lung_2 f_lung_3
+ amintire 2 f_lung_2 f_lung_3
+@@ -198,6 +202,7 @@
+ canapea 2 f_lung_2 f_lung_3
+ canar 2 f_lung_2 f_lung_3
+ nou 2 f_lung_2 f_lung_3
++OK
+ acas 1 f_lung_2
+ albastru 1 f_lung_2
+ amintire 1 f_lung_2

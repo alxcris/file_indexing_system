@@ -1,0 +1,11 @@
+--- temp.out.norm	2026-05-17 00:11:24.537181300 +0300
++++ tests/out/test42.out.norm	2026-05-17 00:11:24.547181400 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ autor 1 fisier2
+ carte 1 fisier2
+ catalog 1 fisier5

@@ -1,0 +1,11 @@
+--- temp.out.norm	2026-05-17 00:24:29.943398200 +0300
++++ tests/out/test66.out.norm	2026-05-17 00:24:29.951757400 +0300
+@@ -8,7 +8,7 @@
+ 1 einstein
+ 2 pitagora thales
+ 1 newton
+-3 curie  einstein  newton
++3 curie einstein newton
+ fizica 3 curie einstein newton
+ gravitatie 1 newton
+ relativitate 1 einstein

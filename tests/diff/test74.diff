@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 02:27:47.324077400 +0300
++++ tests/out/test74.out.norm	2026-05-17 02:27:47.332076400 +0300
+@@ -1,8 +1,15 @@
+ OK
+ OK
+-OKOKOKOKOKOK
+-OKOK
+-OKacceleratie 1 list1
++2 list1 list2
++1 list1
++2 list1 list2
++2 list1 list2
++1 list1
++OK
++EMPTY
++OK
++1 list1
++acceleratie 1 list1
+ acustica 1 list1
+ aerodinamica 1 list1
+ alhazen 1 list1

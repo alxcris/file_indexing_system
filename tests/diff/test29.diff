@@ -1,0 +1,16 @@
+--- temp.out.norm	2026-05-17 00:24:26.745450300 +0300
++++ tests/out/test29.out.norm	2026-05-17 00:24:26.752453300 +0300
+@@ -6,11 +6,11 @@
+ OK
+ OK
+ OK
+-4 MegumiFushiguro  NoboraKugisaki  SatoruGojo  YujiItadori
++4 MegumiFushiguro NoboraKugisaki SatoruGojo YujiItadori
+ 3 SatoruGojo YujiItadori MegumiFushiguro
+ 2 YujiItadori MegumiFushiguro
+ OK
+-4 MegumiFushiguro  NoboraKugisaki  RyomenSukuna  YujiItadori
++4 MegumiFushiguro NoboraKugisaki RyomenSukuna YujiItadori
+ cursed 4 MegumiFushiguro NoboraKugisaki RyomenSukuna YujiItadori
+ divergent 1 YujiItadori
+ infinity 1 SatoruGojo

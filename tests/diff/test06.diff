@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 00:11:21.604444000 +0300
++++ tests/out/test06.out.norm	2026-05-17 00:11:21.614450800 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ arrows 1 Atreus
+ giant 1 Atreus
+ god 2 Atreus Kratos
+@@ -6,6 +11,8 @@
+ seidr 1 Freya
+ spartan 1 Kratos
+ valkyrie 1 Freya
++OK
++OK
+ arrows 1 Atreus
+ blacksmith 1 Brok
+ dwarf 1 Brok

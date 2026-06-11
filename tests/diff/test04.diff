@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:21.451077900 +0300
++++ tests/out/test04.out.norm	2026-05-17 00:11:21.459079400 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ assassin 5 AltairIbnLaAhad BayekOfSiwa ConnorKenway EdwardKenway EzioAuditore
+ brotherhood 2 AltairIbnLaAhad EzioAuditore
+ caribbean 1 EdwardKenway
+@@ -8,6 +13,9 @@
+ pirate 1 EdwardKenway
+ renaissance 1 EzioAuditore
+ revolution 1 ConnorKenway
++OK
++OK
++OK
+ assassin 7 AltairIbnLaAhad BasimIbnIshaq BayekOfSiwa ConnorKenway EdwardKenway EvieFreye EzioAuditore
+ brotherhood 3 AltairIbnLaAhad Eivor EzioAuditore
+ caribbean 1 EdwardKenway

@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.125999100 +0300
++++ tests/out/test33.out.norm	2026-05-17 02:27:44.132491400 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 3 Ciri Geralt Regis
+ 2 Ciri Yennefer
+-OKOKOKelderblood 1 Ciri
++3 Ciri Geralt Regis
++2 Ciri Yennefer
++1 Yennefer
++elderblood 1 Ciri
+ magic 1 Yennefer
+ monster 1 Geralt
+ princess 1 Ciri

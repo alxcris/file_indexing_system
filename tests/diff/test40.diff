@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.610437300 +0300
++++ tests/out/test40.out.norm	2026-05-17 02:27:44.615310300 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 4 DustinHenderson ElevenHopper HopperChief MaxMayfield
+ 2 DustinHenderson MaxMayfield
+-OKOKOKchief 1 HopperChief
++4 DustinHenderson ElevenHopper HopperChief MaxMayfield
++1 ElevenHopper
++2 DustinHenderson MaxMayfield
++chief 1 HopperChief
+ hawkins 4 DustinHenderson ElevenHopper HopperChief MaxMayfield
+ hero 1 ElevenHopper
+ party 2 DustinHenderson MaxMayfield

@@ -1,0 +1,26 @@
+--- temp.out.norm	2026-05-17 03:17:33.414713500 +0300
++++ tests/out/test55.out.norm	2026-05-17 03:17:33.422713800 +0300
+@@ -60,7 +60,6 @@
+ prapastie 1 doc6
+ NOT FOUND
+ NOT FOUND
+-NOT FOUND
+ OK
+ afaceri 1 doc5
+ ancora 1 doc0
+@@ -77,7 +76,6 @@
+ NOT FOUND
+ OK
+ NOT FOUND
+-NOT FOUND
+ OK
+ OK
+ NOT FOUND
+@@ -217,7 +215,6 @@
+ OK
+ OK
+ NOT FOUND
+-NOT FOUND
+ OK
+ OK
+ OK

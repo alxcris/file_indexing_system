@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.402117000 +0300
++++ tests/out/test37.out.norm	2026-05-17 02:27:44.410124200 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 2 JinSakai Masako
+ 2 JinSakai Atsu
+-OKOKOKghost 2 Atsu JinSakai
++2 JinSakai Masako
++2 Atsu JinSakai
++1 Atsu
++ghost 2 Atsu JinSakai
+ legend 1 JinSakai
+ mongol 1 Khotun
+ samurai 2 JinSakai Masako

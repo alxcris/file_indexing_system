@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 03:17:35.215128100 +0300
++++ tests/out/test79.out.norm	2026-05-17 03:17:35.226290800 +0300
+@@ -22,7 +22,6 @@
+ EMPTY
+ OK
+ NOT FOUND
+-NOT FOUND
+ abis 2 c0 c1
+ algoritm 1 c1
+ amurg 3 c2 c3 c5

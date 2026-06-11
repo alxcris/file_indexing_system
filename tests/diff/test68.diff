@@ -1,0 +1,18 @@
+--- temp.out.norm	2026-05-17 03:03:32.813958400 +0300
++++ tests/out/test68.out.norm	2026-05-17 03:03:32.820979700 +0300
+@@ -29,13 +29,13 @@
+ OK
+ 2 titanic gladiatorul
+ 1 columna
+-5 `Ñ¸Ž^ dacii gladiatorul matrix titanic
++4 dacii gladiatorul matrix titanic
+ actiune 1 matrix
+ aventura 1 avatar
+ drama 2 gladiatorul titanic
+ istorie 2 columna dacii
+ mister 1 memento
+-premiu 5 `Ñ¸Ž^ dacii gladiatorul matrix titanic
++premiu 4 dacii gladiatorul matrix titanic
+ razboi 3 columna dacii gladiatorul
+ romance 1 titanic
+ sf 4 avatar inception matrix tenet

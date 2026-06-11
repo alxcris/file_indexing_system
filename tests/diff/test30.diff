@@ -1,0 +1,16 @@
+--- temp.out.norm	2026-05-17 00:24:26.831455800 +0300
++++ tests/out/test30.out.norm	2026-05-17 00:24:26.838455100 +0300
+@@ -6,11 +6,11 @@
+ OK
+ OK
+ OK
+-4 Denji  HayakawaAki  MakimaSan  PowerBlood
++4 Denji HayakawaAki MakimaSan PowerBlood
+ 3 MakimaSan Denji PowerBlood
+ 2 MakimaSan Denji
+ OK
+-3 Denji  HayakawaAki  MakimaSan
++3 Denji HayakawaAki MakimaSan
+ 4 MakimaSan Denji PowerBlood CosmosAngel
+ angel 1 CosmosAngel
+ blood 1 PowerBlood

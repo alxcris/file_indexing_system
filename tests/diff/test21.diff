@@ -1,0 +1,13 @@
+--- temp.out.norm	2026-05-17 00:24:26.024682700 +0300
++++ tests/out/test21.out.norm	2026-05-17 00:24:26.030690000 +0300
+@@ -19,8 +19,8 @@
+ spartan 1 Kratos
+ valkyrie 1 Freya
+ wisdom 1 Mimir
+-2 Atreus  Kratos
+-2 Atreus  Mimir
++2 Atreus Kratos
++2 Atreus Mimir
+ OK
+ EMPTY
+ arrows 1 Atreus

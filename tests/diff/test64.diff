@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:05:04.180963900 +0300
++++ tests/out/test64.out.norm	2026-05-17 02:05:04.189732300 +0300
+@@ -0,0 +1,11 @@
++OK
++OK
++OK
++OK
++OK
++OK
++3 doc_1 doc_2 doc_8
++2 doc_1 doc_2
++1 doc_1
++1 doc_1
++1 doc_1

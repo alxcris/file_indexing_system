@@ -1,0 +1,8 @@
+--- temp.out.norm	2026-05-17 00:11:26.024977600 +0300
++++ tests/out/test57.out.norm	2026-05-17 00:11:26.031977900 +0300
+@@ -1,4 +1,5 @@
+ OK
++OK
+ NOT FOUND
+ OK
+ mar 1 f_edge

@@ -1,0 +1,7 @@
+--- temp.out.norm	2026-05-17 03:08:04.430412900 +0300
++++ tests/out/test59.out.norm	2026-05-17 03:08:04.438416200 +0300
+@@ -19,3 +19,4 @@
+ OK
+ marinar 1 f_altul
+ OK
++EMPTY

@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.266580300 +0300
++++ tests/out/test35.out.norm	2026-05-17 02:27:44.273579500 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 3 Dina Ellie Joel
+ 3 Ellie Abby Joel
+-OKOKOKboston 1 Joel
++3 Abby Ellie Joel
++3 Dina Ellie Joel
++1 Ellie
++boston 1 Joel
+ fireflies 3 Abby Ellie Joel
+ immune 1 Ellie
+ infected 1 Ellie

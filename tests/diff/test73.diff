@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 02:27:47.229527600 +0300
++++ tests/out/test73.out.norm	2026-05-17 02:27:47.238353600 +0300
+@@ -6,9 +6,15 @@
+ OK
+ OK
+ OK
+-OKOKOKOKOK
+-OKOK
+-OKactiune 1 greu_de_ucis
++EMPTY
++2 gopo gumball
++3 gladiatorul godfather gopo
++3 gladiatorul godfather greu_de_ucis
++OK
++1 gumball
++OK
++1 gopo
++actiune 1 greu_de_ucis
+ crime 1 godfather
+ desen 1 gopo
+ drama 1 gladiatorul

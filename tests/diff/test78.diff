@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 03:17:35.135078300 +0300
++++ tests/out/test78.out.norm	2026-05-17 03:17:35.145080000 +0300
+@@ -97,7 +97,6 @@
+ NOT FOUND
+ EMPTY
+ NOT FOUND
+-NOT FOUND
+ OK
+ OK
+ 1 c1

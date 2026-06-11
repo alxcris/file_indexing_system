@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.549112500 +0300
++++ tests/out/test39.out.norm	2026-05-17 02:27:44.555300900 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 2 Aloy Sylens
+ 1 Kotallo
+-OKOKOKeclipse 1 Sylens
++2 Aloy Sylens
++2 Kotallo Regalla
++1 Aloy
++eclipse 1 Sylens
+ hunter 1 Aloy
+ machine 2 Aloy Sylens
+ nora 1 Aloy

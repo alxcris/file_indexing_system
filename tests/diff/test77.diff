@@ -1,0 +1,10 @@
+--- temp.out.norm	2026-05-17 03:03:33.470097600 +0300
++++ tests/out/test77.out.norm	2026-05-17 03:03:33.476095300 +0300
+@@ -46,7 +46,6 @@
+ sclipici 1 b2
+ scoica 1 b2
+ sfera 2 b2 b4
+-smarald 1 b4
+ spectru 1 b2
+ telescop 1 b2
+ umbra 1 b2

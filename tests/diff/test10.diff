@@ -1,0 +1,17 @@
+--- temp.out.norm	2026-05-17 00:11:21.890639400 +0300
++++ tests/out/test10.out.norm	2026-05-17 00:11:21.898639800 +0300
+@@ -1,7 +1,14 @@
++OK
++OK
++OK
++OK
++OK
+ hawkins 3 DustinHenderson ElevenHopper MikeWheeler
+ party 2 DustinHenderson MikeWheeler
+ psychic 1 ElevenHopper
+ upsidedown 1 ElevenHopper
++OK
++OK
+ chief 1 HopperChief
+ hawkins 5 DustinHenderson ElevenHopper HopperChief MaxMayfield MikeWheeler
+ party 3 DustinHenderson MaxMayfield MikeWheeler

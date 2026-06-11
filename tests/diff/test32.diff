@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.072973500 +0300
++++ tests/out/test32.out.norm	2026-05-17 02:27:44.078972400 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 3 LukeSkywalker ObiWanKenobi YodaMaster
+ 2 DarthVader YodaMaster
+-OKOKOKchosen 1 DarthVader
++3 LukeSkywalker ObiWanKenobi YodaMaster
++2 DarthVader LukeSkywalker
++2 DarthVader YodaMaster
++chosen 1 DarthVader
+ force 2 DarthVader YodaMaster
+ jedi 3 LukeSkywalker ObiWanKenobi YodaMaster
+ lightsaber 2 DarthVader LukeSkywalker

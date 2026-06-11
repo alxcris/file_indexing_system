@@ -1,0 +1,19 @@
+--- temp.out.norm	2026-05-17 00:11:21.267639400 +0300
++++ tests/out/test01.out.norm	2026-05-17 00:11:21.273639400 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ asgardian 1 Thor
+ avenger 4 BlackWidow CaptainAmerica IronMan Thor
+ billionaire 1 IronMan
+@@ -7,6 +12,7 @@
+ supersoldier 1 CaptainAmerica
+ thunder 1 Thor
+ villain 1 Thanos
++OK
+ asgardian 1 Thor
+ avenger 5 BlackWidow CaptainAmerica Hulk IronMan Thor
+ billionaire 1 IronMan

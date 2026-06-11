@@ -1,0 +1,14 @@
+--- temp.out.norm	2026-05-17 02:27:44.477643800 +0300
++++ tests/out/test38.out.norm	2026-05-17 02:27:44.483648900 +0300
+@@ -8,7 +8,10 @@
+ OK
+ 4 ChloeFrager ElenaFisher NathanDrake SamDrake
+ 1 NathanDrake
+-OKOKOKadventurer 4 ChloeFrager ElenaFisher NathanDrake SamDrake
++4 ChloeFrager ElenaFisher NathanDrake SamDrake
++1 NathanDrake
++1 SamDrake
++adventurer 4 ChloeFrager ElenaFisher NathanDrake SamDrake
+ hunter 1 NathanDrake
+ journalist 1 ElenaFisher
+ relic 1 NathanDrake

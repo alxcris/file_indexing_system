@@ -1,0 +1,24 @@
+--- temp.out.norm	2026-05-18 18:58:51.966398500 +0300
++++ tests/out/test56.out.norm	2026-05-18 18:58:51.976389500 +0300
+@@ -0,0 +1,21 @@
++OK
++OK
++OK
++OK
++catalog 1 f1
++elev 2 f1 f2
++pauza 1 f2
++profesor 2 f1 f2
++scoala 2 f1 f2
++OK
++OK
++elev 2 f1 f2
++profesor 2 f1 f2
++scoala 2 f1 f2
++OK
++elev 1 f2
++profesor 1 f2
++scoala 1 f2
++OK
++NOT FOUND
++EMPTY

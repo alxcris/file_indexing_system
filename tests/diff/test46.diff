@@ -1,0 +1,8 @@
+--- temp.out.norm	2026-05-18 18:58:51.078877200 +0300
++++ tests/out/test46.out.norm	2026-05-18 18:58:51.088874300 +0300
+@@ -0,0 +1,5 @@
++OK
++NOT FOUND
++OK
++NOT FOUND
++EMPTY

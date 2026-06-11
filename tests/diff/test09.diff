@@ -1,0 +1,21 @@
+--- temp.out.norm	2026-05-17 00:11:21.821591800 +0300
++++ tests/out/test09.out.norm	2026-05-17 00:11:21.828595800 +0300
+@@ -1,3 +1,8 @@
++OK
++OK
++OK
++OK
++OK
+ eclipse 1 Sylens
+ hunter 1 Aloy
+ machine 2 Aloy Sylens
+@@ -5,6 +10,9 @@
+ oseram 1 Erend
+ outcast 1 Sylens
+ warrior 1 Erend
++OK
++OK
++OK
+ eclipse 1 Sylens
+ hunter 1 Aloy
+ machine 2 Aloy Sylens

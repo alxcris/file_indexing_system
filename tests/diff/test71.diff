@@ -1,0 +1,13 @@
+--- temp.out.norm	2026-05-17 02:27:47.031426400 +0300
++++ tests/out/test71.out.norm	2026-05-17 02:27:47.037951700 +0300
+@@ -1,5 +1,9 @@
+ OK
+ OK
+-OKOKOKOKarta 2 brancusi braque
++EMPTY
++1 brancusi
++2 brancusi braque
++EMPTY
++arta 2 brancusi braque
+ pictura 1 braque
+ sculptura 1 brancusi

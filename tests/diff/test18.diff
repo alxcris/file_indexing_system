@@ -1,0 +1,20 @@
+--- temp.out.norm	2026-05-17 00:11:22.604211700 +0300
++++ tests/out/test18.out.norm	2026-05-17 00:11:22.614214400 +0300
+@@ -1,11 +1,17 @@
+ OK
+ OK
++OK
++OK
++OK
++OK
++OK
+ owl 1 Philippa
+ school 2 EskelWitcher LambertWitcher
+ sorceress 1 Philippa
+ swords 1 LambertWitcher
+ witcher 2 EskelWitcher LambertWitcher
+ wolf 2 EskelWitcher LambertWitcher
++OK
+ friend 1 Regis
+ owl 1 Philippa
+ school 2 EskelWitcher LambertWitcher
